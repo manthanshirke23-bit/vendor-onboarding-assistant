@@ -45,10 +45,17 @@ The default is a mock extractor (pattern matching), not a real model. Say so in 
 Only .txt documents are read; PDF and scanned images are not supported.
 
 ## Web demo script
-1. Sign in as priya: dashboard, then Exceptions, then open SUP005.
-2. Open SUP001 and click "Recommend for approval".
-3. Sign in as arjun: open SUP001, try Approve without the checkbox (blocked), tick it and approve.
-4. Sign in as orion: upload sample_uploads/SUP002_pan.txt as the PAN card.
-5. As arjun, open the Audit log.
+## 🌐 Live Demo
 
-Password for every demo account: Demo@12345
+**Deployed Application:** [Vendor Onboarding Assistant](https://vendor-onboarding-assistant.onrender.com/)
+
+You can access the live application using the demo credentials below:
+
+| Role | Username | Password |
+|---|---|---|
+| Procurement | `priya` | `Demo@12345` |
+| Approver | `arjun` | `Demo@12345` |
+| Supplier 1 | `nimbus` | `Demo@12345` |
+| Supplier 2 | `orion` | `Demo@12345` |
+
+**Note:** These are demonstration accounts created for testing the application. Do not use real or confidential supplier information.
