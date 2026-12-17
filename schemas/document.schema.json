@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["document_type", "company_name", "pan", "gstin", "registration_number",
+               "account_number", "ifsc", "issue_date", "expiry_date", "confidence", "suspicious_text"],
+  "properties": {
+    "document_type": {"enum": ["INCORPORATION", "PAN_CARD", "GST_CERTIFICATE", "BANK_PROOF", "INSURANCE", "OTHER"]},
+    "company_name": {"type": ["string", "null"]},
+    "pan": {"type": ["string", "null"]},
+    "gstin": {"type": ["string", "null"]},
+    "registration_number": {"type": ["string", "null"]},
+    "account_number": {"type": ["string", "null"]},
+    "ifsc": {"type": ["string", "null"]},
+    "issue_date": {"type": ["string", "null"], "format": "date"},
+    "expiry_date": {"type": ["string", "null"], "format": "date"},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "suspicious_text": {"type": "boolean"}
+  }
+}

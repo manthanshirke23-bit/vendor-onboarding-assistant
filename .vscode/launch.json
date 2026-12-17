@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Web UI", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/web.py",
+     "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Live demo", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/demo.py",
+     "console": "integratedTerminal", "cwd": "${workspaceFolder}"},
+    {"name": "Interactive app", "type": "debugpy", "request": "launch", "program": "${workspaceFolder}/app.py",
+     "console": "integratedTerminal", "cwd": "${workspaceFolder}"}
+  ]
+}
